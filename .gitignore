@@ -1,0 +1,11 @@
+data/
+results/
+miniconda3/
+__pycache__/
+logs/
+*.npy
+*.tgz
+*.tar.gz
+*.gz
+*.err
+*.out
